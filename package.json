@@ -1,0 +1,10 @@
+{
+  "name": "QAx",
+  "packageManager": "yarn@4.14.1",
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@shelex/cypress-allure-plugin": "^2.41.2",
+    "allure-commandline": "^2.42.0",
+    "cypress": "12.2.0"
+  }
+}
